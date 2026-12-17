@@ -60,3 +60,8 @@ clause-pulse/
 - `GET /api/jobs` — Lists all uploaded documents and their live status.
 - `GET /api/jobs/{job_id}` — Returns job status, page count, and extracted clauses grouped by category/risk.
 - `POST /api/jobs/{job_id}/ask` — Answers a natural-language question using keyword overlap scoring and returns exact `Page X` citations.
+##screenshots
+<img width="1896" height="838" alt="image" src="https://github.com/user-attachments/assets/f01accd6-aa3a-4994-8684-04df984c095f" />
+<img width="1890" height="832" alt="image" src="https://github.com/user-attachments/assets/5c5a6afd-c454-4241-b6b0-62cd3413fd19" />
+<img width="1890" height="831" alt="image" src="https://github.com/user-attachments/assets/42b394f6-c8e5-4dad-9e81-69a15d1bae1e" />
+
